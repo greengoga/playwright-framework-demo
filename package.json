@@ -1,0 +1,21 @@
+{
+  "name": "playwright-framework-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-style Playwright + TypeScript test framework: Page Objects, data-driven tests, accessibility checks, CI and Allure reports. Target: the live site ¿Llega a Canarias?",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:headed": "playwright test --headed --project=desktop-chromium",
+    "report:allure": "allure generate ./allure-results -o ./allure-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.0.0",
+    "allure": "^3.0.0",
+    "allure-playwright": "^3.0.0",
+    "typescript": "^5.6.0"
+  }
+}
